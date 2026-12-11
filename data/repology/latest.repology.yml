@@ -76,6 +76,19 @@
     - me@adamthiede.com
   licenses:
     - GPL-3.0-only
+- repo: alpine_3_25
+  subrepo: community
+  srcname: reader
+  binname: reader
+  visiblename: reader
+  version: 0.6.0
+  origversion: 0.6.0-r1
+  status: outdated
+  summary: reader parses a web page for its actual content and displays it in nicely highlighted text on the command line.
+  maintainers:
+    - me@adamthiede.com
+  licenses:
+    - GPL-3.0-only
 - repo: alpine_edge
   subrepo: community
   srcname: reader
@@ -116,7 +129,7 @@
 - repo: homebrew_casks
   srcname: reader
   visiblename: Readwise Reader
-  version: 0.1.3686
+  version: 0.1.3738
   origversion: null
   status: outdated
   summary: Save articles to read, highlight key content, and organise notes for review
@@ -227,7 +240,7 @@
   binname: reader
   visiblename: www/reader
   version: 0.6.1
-  origversion: null
+  origversion: 0.6.1nb1
   status: newest
   summary: Lightweight tool offering better readability of web pages on the CLI
   maintainers:

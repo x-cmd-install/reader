@@ -1,16 +1,3 @@
-- repo: void_x86_64
-  subrepo: x86_64
-  srcname: reader
-  binname: reader
-  visiblename: reader
-  version: 0.6.0
-  origversion: 0.6.0_2
-  status: outdated
-  summary: Lightweight CLI tool offering better readability of web pages
-  maintainers:
-    - git@yushi.one
-  licenses:
-    - GPL-3.0-or-later
 - repo: alpine_3_19
   subrepo: community
   srcname: reader
@@ -142,7 +129,7 @@
 - repo: homebrew_casks
   srcname: reader
   visiblename: Readwise Reader
-  version: 0.1.3814
+  version: 0.1.3817
   origversion: null
   status: outdated
   summary: Save articles to read, highlight key content, and organise notes for review
@@ -260,3 +247,16 @@
     - pkgsrc-users@netbsd.org
   categories:
     - www
+- repo: void_x86_64
+  subrepo: x86_64
+  srcname: reader
+  binname: reader
+  visiblename: reader
+  version: 0.6.0
+  origversion: 0.6.0_2
+  status: outdated
+  summary: Lightweight CLI tool offering better readability of web pages
+  maintainers:
+    - git@yushi.one
+  licenses:
+    - GPL-3.0-or-later

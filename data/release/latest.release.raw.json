@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 9798773,
       "digest": "sha256:68b6d09f47bf2f6f27196d7643c210fae75d5cafcbadee9f269ca66ad7446f96",
-      "download_count": 17,
+      "download_count": 18,
       "created_at": "2026-10-04T13:04:42Z",
       "updated_at": "2026-10-04T13:04:42Z",
       "browser_download_url": "https://github.com/mrusme/reader/releases/download/v0.6.1/reader_0.6.1_darwin_arm64.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 10148009,
       "digest": "sha256:581c4323a6ee628397e0db103f24669b01452d6756ff9212cd85bf0b7dfda593",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-10-04T13:04:43Z",
       "updated_at": "2026-10-04T13:04:43Z",
       "browser_download_url": "https://github.com/mrusme/reader/releases/download/v0.6.1/reader_0.6.1_dragonfly_amd64.tar.gz"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 10276845,
       "digest": "sha256:012491e2504551309b7804c219187296c944f13091e70c364a21dd3f368a5ee8",
-      "download_count": 249,
+      "download_count": 251,
       "created_at": "2026-10-04T13:04:40Z",
       "updated_at": "2026-10-04T13:04:41Z",
       "browser_download_url": "https://github.com/mrusme/reader/releases/download/v0.6.1/reader_0.6.1_linux_amd64.tar.gz"
@@ -1759,7 +1759,7 @@
       "state": "uploaded",
       "size": 10090731,
       "digest": "sha256:96afafda8cad3f0bb91a45af2a6b91be55c24ef7f854c21537fe22f0d67f8be9",
-      "download_count": 8,
+      "download_count": 9,
       "created_at": "2026-10-04T13:04:40Z",
       "updated_at": "2026-10-04T13:04:41Z",
       "browser_download_url": "https://github.com/mrusme/reader/releases/download/v0.6.1/reader_0.6.1_windows_386.zip"

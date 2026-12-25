@@ -1,16 +1,3 @@
-- repo: alpine_3_19
-  subrepo: community
-  srcname: reader
-  binname: reader
-  visiblename: reader
-  version: 0.4.4
-  origversion: 0.4.4-r4
-  status: outdated
-  summary: reader parses a web page for its actual content and displays it in nicely highlighted text on the command line.
-  maintainers:
-    - me@adamthiede.com
-  licenses:
-    - GPL-3.0-only
 - repo: alpine_3_20
   subrepo: community
   srcname: reader
@@ -50,6 +37,19 @@
     - me@adamthiede.com
   licenses:
     - GPL-3.0-only
+- repo: alpine_3_19
+  subrepo: community
+  srcname: reader
+  binname: reader
+  visiblename: reader
+  version: 0.4.4
+  origversion: 0.4.4-r4
+  status: outdated
+  summary: reader parses a web page for its actual content and displays it in nicely highlighted text on the command line.
+  maintainers:
+    - me@adamthiede.com
+  licenses:
+    - GPL-3.0-only
 - repo: alpine_3_23
   subrepo: community
   srcname: reader
@@ -63,6 +63,18 @@
     - me@adamthiede.com
   licenses:
     - GPL-3.0-only
+- repo: pkgsrc_2026_2
+  srcname: www/reader
+  binname: reader
+  visiblename: www/reader
+  version: 0.5.0
+  origversion: 0.5.0nb13
+  status: outdated
+  summary: Lightweight tool offering better readability of web pages on the CLI
+  maintainers:
+    - pkgsrc-users@netbsd.org
+  categories:
+    - www
 - repo: alpine_3_24
   subrepo: community
   srcname: reader
@@ -129,7 +141,7 @@
 - repo: homebrew_casks
   srcname: reader
   visiblename: Readwise Reader
-  version: 0.1.3817
+  version: 0.1.3843
   origversion: null
   status: outdated
   summary: Save articles to read, highlight key content, and organise notes for review
@@ -211,18 +223,6 @@
     - ports@openbsd.org
   categories:
     - www
-- repo: pkgsrc_2026_2
-  srcname: www/reader
-  binname: reader
-  visiblename: www/reader
-  version: 0.5.0
-  origversion: 0.5.0nb13
-  status: outdated
-  summary: Lightweight tool offering better readability of web pages on the CLI
-  maintainers:
-    - pkgsrc-users@netbsd.org
-  categories:
-    - www
 - repo: pkgsrc_2026_3
   srcname: www/reader
   binname: reader
@@ -247,6 +247,30 @@
     - pkgsrc-users@netbsd.org
   categories:
     - www
+- repo: vaur
+  srcname: reader
+  binname: reader
+  visiblename: reader
+  version: 0.4.5
+  origversion: 0.4.5-1
+  status: outdated
+  summary: reader parses a web page for its actual content and displays it in nicely highlighted text on the command line.
+  maintainers:
+    - adamthiede@aur
+  licenses:
+    - GPL-3.0
+- repo: vaur
+  srcname: reader-bin
+  binname: reader-bin
+  visiblename: reader-bin
+  version: 0.6.1
+  origversion: 0.6.1-0
+  status: newest
+  summary: A minimal command line reader offering better readability of web pages on the CLI.
+  maintainers:
+    - themariusus@aur
+  licenses:
+    - GPL-3.0
 - repo: void_x86_64
   subrepo: x86_64
   srcname: reader
